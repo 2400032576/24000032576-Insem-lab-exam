@@ -1,0 +1,12 @@
+import React from 'react'
+import Child2 from './Child2';
+const Child1 = (props) => {
+    const {key1,key2}=props;
+  return (
+    <div>
+       <Child1{...Child1.apply.props} />
+        </div>
+  )
+}
+
+export default Child1
